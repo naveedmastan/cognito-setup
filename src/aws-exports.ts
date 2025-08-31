@@ -1,0 +1,1 @@
+const awsconfig = { Auth: { region: process.env.VITE_AWS_REGION, userPoolId: process.env.VITE_COGNITO_USER_POOL_ID, userPoolWebClientId: process.env.VITE_COGNITO_CLIENT_ID } }; export default awsconfig;
